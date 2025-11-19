@@ -1,0 +1,109 @@
+body, html{
+ background-color: #0A0F24;
+ margin: 0px;
+ padding: 0px;
+ display: flex;
+ flex-direction: column;
+ font-family: "Poppins", sans-serif;
+}
+nav{
+ display:flex;
+ width:100%;
+ height: 10%;
+ background-color:#7fffd4;
+}
+nav ul li {
+ display: inline;
+}
+nav ul {
+ display: flex;
+ gap: 20px;
+}
+a{
+ text-decoration: none;
+ color:black;
+}
+header{
+ display:flex;
+ background-color:aliceblue;
+ width: 100%;
+ height: 200px;
+}
+header .profile{
+ width: 40%;
+ height: 100%;
+ display:flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ background-color: red;
+}
+
+header .profile img{
+ width: 90%;
+ height: 80%;
+ border-radius: 20px;
+ object-fit: cover;
+ object-position: 10% 20%;
+}
+header .title{
+ width: 100%;
+ background-color: yellow;
+ color: black;
+}
+.title .main, .title .sub{
+ display:flex;
+ margin-left: 20px;
+}
+header .title .text p{
+ font-size: 30px;
+ font-weight: bold;
+ padding-left: 20px;
+}
+header .title .text span{
+ color:#7fffd4;
+}
+header .title .sub p{
+ font-size: 15px;
+ font-weight: normal;
+}
+section .main1{
+ display: flex;
+ flex-direction: center;
+ background-color: yellow;
+ width: 100%;
+}
+section .main1 .post1{
+ display:flex;
+}
+section .main1 .post1 img{
+ width:40%;
+} 
+section .main1 .post1 .exp{
+ width: 60%;
+ display:flex;
+ flex-direction: column;
+}
+.post1 img{
+ width: 300px;
+ height: 200px;
+ object-fit: cover;
+ object-position: 10% 50%;
+ margin: 20px;
+ border-radius: 20px;
+} 
+section.main h1{
+ margin-left: 20px;
+ justify-self: center;
+}
+footer{
+ width:100%;
+ height: fit-content; /*sesuaikan dengan tinggi isi */
+ padding-top: 30px;/* jarak dalam atas tambah */
+ padding-bottom: 30px; /* jarak dalem bawah tambah */
+ position:sticky; /*lengket, tidak kesana kemari */
+ bottom: 0; /* atur posisi dari bawah tingginya */
+ background-color: black;
+ color:white;
+ display:flex; /* dipenuhin kanan kiri */
+ justify-content: center; /* content ketengahin seusai alur */
